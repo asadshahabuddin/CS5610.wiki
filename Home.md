@@ -137,7 +137,7 @@ Welcome to the CS5610 wiki!
 
 <!-- Entry 4 : BEGIN -->
 <!-- Title -->
-<h3>Completed experiments 16 through 20</h3>
+<h3>Completed experiments 21 through 25</h3>
 
 <!-- Contents : BEGIN -->
 <p>
