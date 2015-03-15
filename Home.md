@@ -269,3 +269,14 @@ Welcome to the CS5610 wiki!
 </p>
 <!-- Contents : END -->
 <!-- Entry 6 : END -->
+
+<!-- Entry 7 : BEGIN -->
+<!-- Title -->
+<h3>Updated Homepage</h3>
+
+<!-- Contents : BEGIN -->
+<p>
+    I enhanced my homepage this week. CSS and HTML have been used to make it a resposive and attractive webpage. Content has been divided into sections with information about my academics, interests, experiments and contact methods.
+</p>
+<!-- Contents : END -->
+<!-- Entry 7 : END -->
